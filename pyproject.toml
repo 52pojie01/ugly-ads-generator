@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ugly-ads-generator"
+version = "0.1.0"
+description = "用AI批量生成土味高点击率广告图 - 反套路广告素材生成器"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "52pojie01"},
+]
+keywords = ["广告", "生成器", "土味", "AI", "PIL"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Graphics",
+]
+
+dependencies = [
+    "Pillow>=10.0.0",
+    "click>=8.0.0",
+    "Jinja2>=3.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0.0"]
+
+[project.scripts]
+ugly-ads = "ugly_ads.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/52pojie01/ugly-ads-generator"
+
+[tool.setuptools.package-data]
+ugly_ads = ["templates/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

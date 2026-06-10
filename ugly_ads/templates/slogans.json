@@ -1,0 +1,48 @@
+{
+  "headline_templates": [
+    "震惊！{product}竟然只要{price}！",
+    "{product}大降价！原价{original_price}现在只要{price}！",
+    "疯了！{product}直降{discount}！手慢无！",
+    "全网最低！{product}仅需{price}！",
+    "老板疯了！{product}亏本甩卖{price}起！",
+    "不买后悔！{product}今日特价{price}！",
+    "抢疯了！{product}限时{price}！",
+    "最后100件！{product}清仓价{price}！",
+    "天哪！{product}居然只要{price}！",
+    "赶紧抢！{product}秒杀价{price}！"
+  ],
+  "selling_point_templates": [
+    "【{point}】不是梦！",
+    "拥有{point}，告别平庸！",
+    "{point}黑科技，领先一步！",
+    "独家{point}，别家没有！",
+    "{point}，用过都说好！",
+    "升级版{point}，更强更耐用！"
+  ],
+  "urgency_templates": [
+    "限时{hours}小时！过期恢复原价！",
+    "仅剩{count}件！卖完即止！",
+    "前{count}名下单再减{discount}元！",
+    "今日下单送好礼！价值{gift_value}元！",
+    "倒计时{hours}小时！错过再等一年！",
+    "库存告急！最后{count}件！"
+  ],
+  "cta_templates": [
+    "立即抢购>>>",
+    "点击购买→→→",
+    "马上抢！👇",
+    "手慢无！立即下单！",
+    "限时特惠，立即抢！🔥",
+    "👇点击下方立即抢购👇"
+  ],
+  "price_combos": [
+    {"original": 599, "now": 99, "discount": "1.7折"},
+    {"original": 399, "now": 59, "discount": "1.5折"},
+    {"original": 299, "now": 39, "discount": "1.3折"},
+    {"original": 1999, "now": 299, "discount": "1.5折"},
+    {"original": 999, "now": 149, "discount": "1.5折"},
+    {"original": 199, "now": 29, "discount": "1.5折"},
+    {"original": 899, "now": 99, "discount": "1.1折"},
+    {"original": 1599, "now": 199, "discount": "1.2折"}
+  ]
+}
